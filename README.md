@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Fernando Oliveira</h1>
-<h3 align="center">Software Engineer</h3>
+<h3 align="center">Senior Data Engineer</h3>
 <img src="https://www.nielsen.com/wp-content/uploads/sites/3/2019/04/data-science-icon-animation-banner-clockwise.gif" height='250' width='1000' style="vertical-align:middle">
 
-- 🌱 I’m currently learning **Big Data on Kubernetes and Data Mesh**
+- 🌱 I’m a fully remote Senior Data Engineer, currently building **AI and agent tooling around data pipelines**
 
 - 👨‍💻 All of my projects are available below! Feel free to share your thoughts.
 
-- 💬 Ask me about **Data Engineering, Kubernetes, or any data-related stuff**
+- 💬 Ask me about **Data Engineering, Python, SQL, Airflow, dbt, Spark, and Databricks (Associate and Professional certified)**
 
 - 📫 How to reach me **oliveirafer06@gmail.com**
 
